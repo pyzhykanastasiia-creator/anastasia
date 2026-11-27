@@ -19,7 +19,7 @@ const config = [
     title: 'faq1',
     textQuestion: 'HOW DO I RESERVE MY WEDDING DATE?',
     textAnswer:
-      'To secure your date, I require a prepayment of €100. This amount is deducted from the total cost on your wedding day. Once the invoice is paid, your date is officially booked in my calendar.',
+      'To secure your date, I require a prepayment of €200. This amount is deducted from the total cost on your wedding day. Once the invoice is paid, your date is officially booked in my calendar.',
   },
   {
     title: 'faq2',
