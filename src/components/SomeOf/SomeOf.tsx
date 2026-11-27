@@ -25,7 +25,7 @@ const config = {
     },
   {
   title: 'Hairstyle 3',
-  image: '/img/homepage/bridal-half-up-half-down-hairstyle.jpg',
+  image: '/img/homepage/bridal-half-up-half-down-hairstylist.JPG',
 },
   ]
 };
